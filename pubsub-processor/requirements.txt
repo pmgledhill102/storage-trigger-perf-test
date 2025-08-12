@@ -1,0 +1,5 @@
+google-cloud-pubsub
+google-cloud-storage
+flask
+gunicorn
+google-cloud-logging
